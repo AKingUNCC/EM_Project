@@ -1,5 +1,7 @@
 """MILESTONE 1 — the navigation field.  YOUR WORK.
 
+Authors: Aaron King, Luis Vasquez-Martinez
+
 Work through emlab/warmup.py and scripts/m0_warmup.py before starting here.
 Two of the functions below are the warm-up example again, with a circle in
 place of a straight wire, so you can copy its structure.

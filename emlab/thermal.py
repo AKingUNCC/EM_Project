@@ -1,5 +1,7 @@
 """MILESTONE 3 — what the field costs.  YOUR WORK.
 
+Authors: Aaron King, Luis Vasquez-Martinez
+
 Short functions, one trap.  The field is set by the ampere-turns N*I, but each
 turn carries only I, and heating goes as the square of what flows in the
 conductor.  Putting N*I into P = I^2 R overstates the heat by N^2 — a factor
